@@ -1,5 +1,9 @@
 # Changelog
 
+## [11.2.0] - 2026-12-30
+Logiciel Windows EXE, Linux DEB, Packages, docs installation/utilisation.
+
+
 ## [11.1.1] - 2026-12-30
 RC correction : workflow Release idempotent éprouvé par tag.
 
