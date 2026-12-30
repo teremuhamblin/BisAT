@@ -1,5 +1,9 @@
 # Changelog
 
+## [11.1.1] - 2026-12-30
+RC correction : workflow Release idempotent éprouvé par tag.
+
+
 ## [11.1.0] - 2026-12-30
 Performances, sécurité, docs, workflows, gouvernance.
 
