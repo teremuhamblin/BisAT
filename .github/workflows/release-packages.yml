@@ -1,0 +1,36 @@
+name: Release Packages
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch: {}
+permissions: {contents: write, packages: write}
+jobs:
+  windows-exe:
+    name: Windows EXE
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install pyinstaller
+      - run: pyinstaller --onefile --name BisAT main.py
+      - uses: actions/upload-artifact@v4
+        with: {name: BisAT-windows, path: dist/BisAT.exe}
+  linux-deb:
+    name: Linux DEB
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: bash packaging/build-deb.sh
+      - uses: actions/upload-artifact@v4
+        with: {name: BisAT-linux, path: dist/*.deb}
+  ghcr:
+    name: Publish GHCR
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u ${{ github.actor }} --password-stdin
+          docker build -t ghcr.io/teremuhamblin/bisat:latest -t ghcr.io/teremuhamblin/bisat:${{ github.ref_name }} .
+          docker push ghcr.io/teremuhamblin/bisat:latest
+          docker push ghcr.io/teremuhamblin/bisat:${{ github.ref_name }}
