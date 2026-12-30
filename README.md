@@ -1,4 +1,5 @@
-###### README.md >> markdown 
+![BisAT](assets/banner.svg)
+
 # 🜔 Le BisAT 🇫🇷
 > Bureau d’Intelligence de la Sécurité
 
@@ -6,7 +7,7 @@
 
    - Diffusion strictement contrôlée.
    - Version doctrinale étendue.
-   - v11.0.0
+   - v11.1.0
 
 ### 1. Mandat institutionnel
 - Le BisAT constitue une entité doctrinale de cyber‑renseignement dédiée à la protection des intérêts nationaux et à la neutralisation des menaces numériques.  
@@ -19,7 +20,7 @@ Ses opérations reposent sur des protocoles à diffusion restreinte, appliqués 
 
 ### 2. Architecture doctrinale
 ```text
-[TRÈS SECRET]  Architecture doctrinale BisAT v11.0.0
+[TRÈS SECRET]  Architecture doctrinale BisAT v11.1.0
 ──────────────────────────────────────────────────────
 NIVEAU 0 : Autorité Nationale
 NIVEAU 1 : Commandement Cyber
@@ -48,7 +49,7 @@ Cadre de responsabilité hiérarchique
 - Intervention sur incidents cyber  
 - Résilience en environnement dégradé  
 
->Extensions v11.0.0 :
+>Extensions v11.1.0 :
 - Supervision doctrinale des sections opérationnelles  
 - Harmonisation des protocoles internes  
 - Contrôle de conformité cyber‑défense  
@@ -64,7 +65,7 @@ Cadre de responsabilité hiérarchique
 "Résilience" — maintien opérationnel en environnement dégradé  
 ```
 
->Principes étendus v11.0.0 :
+>Principes étendus v11.1.0 :
    - Neutralité analytique totale  
    - Séparation stricte des responsabilités  
    - Traçabilité systématique  
@@ -99,7 +100,7 @@ Nom interne : Fraude
 Nom crypté : SIB‑DF (Shadow Intelligence Bureau – Fraud Division)
 ```
 
->Extensions v11.0.0
+>Extensions v11.1.0
 ```text
 Identité doctrinale : Cellule de Gouvernance Cyber  
 Nom stratégique : Bureau d’Intelligence de la Sécurité — BisAT  
@@ -125,7 +126,7 @@ Discrétion  Engagement  Résilience  Adaptation  Conformité  Neutralité  Resp
 - Alignement DGA  
 - Alignement DIRISI  
 - Alignement doctrine cyber française  
-- Alignement normes internes BisAT v11.0.0  
+- Alignement normes internes BisAT v11.1.0  
 
 ---
 
@@ -136,7 +137,7 @@ Discrétion  Engagement  Résilience  Adaptation  Conformité  Neutralité  Resp
 - Supervision des flux classifiés (SIGINT / FUSION)  
 - Gestion des incidents (CYBEROPS)  
 - Conformité et diffusion (ATLAS / DOCTRINE)  
-- Responsabilité hiérarchique étendue v11.0.0  
+- Responsabilité hiérarchique étendue v11.1.0  
 
 ### 11. Cadre de classification interne
 | Niveau | Désignation | Description |
@@ -146,7 +147,7 @@ Discrétion  Engagement  Résilience  Adaptation  Conformité  Neutralité  Resp
 | N2 | Confidentiel | Diffusion limitée |
 | N3 | Secret | Accès autorisé uniquement |
 | N4 | Très Secret | Cellule BisAT uniquement |
-| N5 | Ultra‑Secret | Doctrine v11.0.0 — accès réservé |
+| N5 | Ultra‑Secret | Doctrine v11.1.0 — accès réservé |
 
 ### 12. Cadre de sécurité interne
 ```text
@@ -156,7 +157,7 @@ Discrétion  Engagement  Résilience  Adaptation  Conformité  Neutralité  Resp
 - Protocoles de neutralisation  
 - Procédures de confinement  
 - Audit interne (Enterprise v8.6.0)  
-- Sécurité doctrinale renforcée v11.0.0
+- Sécurité doctrinale renforcée v11.1.0
 ```
 
 ### 13. Cadre de conformité
@@ -166,7 +167,7 @@ Discrétion  Engagement  Résilience  Adaptation  Conformité  Neutralité  Resp
 - Alignement DIRISI  
 - Alignement doctrine cyber française  
 - Alignement normes internes BisAT  
-- Conformité doctrinale étendue v11.0.0
+- Conformité doctrinale étendue v11.1.0
 ``` 
 
 ### 14. Cadre de diffusion
@@ -190,7 +191,7 @@ Discrétion  Engagement  Résilience  Adaptation  Conformité  Neutralité  Resp
 ---
 ---
 ```text
-BisAT v11.0.0 — Doctrine étendue
+BisAT v11.1.0 — Doctrine étendue
 Version institutionnelle stabilisée  
 Compatible Enterprise v8.6.0  
 Compatible architecture multi‑sections  
@@ -199,3 +200,17 @@ Compatible diffusion contrôlée
 ```
 ---
 ---
+
+---
+
+## 🚀 Version v11.1.0
+
+Performances, sécurité, documentation, workflows et gouvernance `.github/` renforcés en mode professionnel intelligent et sophistiqué.
+
+```mermaid
+flowchart LR
+    C[COMCYBER] --> B[BisAT]
+    B --> S[SIGINT]
+    B --> H[HUMINT]
+    B --> O[CYBEROPS]
+```

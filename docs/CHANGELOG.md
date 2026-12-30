@@ -1,3 +1,8 @@
+# Changelog
+
+## [11.1.0] - 2026-12-30
+Performances, sécurité, docs, workflows, gouvernance.
+
 ###### CHANGELOG.md >> markdown 
 # 🜔 BisAT
 - v1.0.0 → v8.6.0
