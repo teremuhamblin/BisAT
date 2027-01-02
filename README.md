@@ -221,3 +221,10 @@ flowchart LR
 
 - 🪟 Windows EXE et 🐧 Linux DEB dans les Releases/Packages
 - [Installation détaillée](docs/INSTALLATION.md) · [Utilisation complète](docs/UTILISATION.md)
+
+## ⚠️ Cadre de publication
+
+- Ce dépôt est un travail de conception et de documentation : il ne contient aucune information classifiée, aucun document officiel et aucune donnée opérationnelle.
+- Les mentions de niveaux et de diffusion relèvent de la mise en forme doctrinale du projet et ne correspondent à aucune classification réelle.
+- Toute source externe citée doit être publique et référencée avec son URL et sa date de consultation.
+- Aucun contenu ne doit décrire de cible réelle, de capacité d'interception ou de procédure applicable hors d'un cadre autorisé.
